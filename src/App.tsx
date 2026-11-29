@@ -186,7 +186,6 @@ function handleImportProjects(rows: Record<string, string>[]) {
   function renderWorkspace() {
     const title = activeNav;
     const allMilestones = projects.flatMap(project => project.milestones.map(m => ({ ...m, projectId: project.id, projectName: project.name, owner: project.owner, rag: project.rag })));
-    const allRisks = projects.flatMap(project => project.risks.map((risk, index) => ({ risk, index, projectId: project.id, projectName: project.name, owner: project.owner, rag: project.rag })));
     const openProject = (id: string) => { setSelectedId(id); setActiveNav('Project Portfolio'); };
     const workspaceIntro: Record<string, string> = {
       'Project Portfolio': 'Search, inspect and open fictional retail technology initiatives.',
